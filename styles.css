@@ -1,0 +1,104 @@
+:root {
+    --culoare-text: ;
+    --mc: red;
+    --bg: #302b33;
+    --variable-width: 40    %
+}
+
+* {
+    color: var(--mc);
+    box-sizing: border-box;
+}
+
+img {
+    display: inline-block;
+}
+
+h1 {
+    font-family: "Pirata One", system-ui;
+}
+
+p {
+    font-size: 24px;
+    padding: 0px 12rem 0px 30px;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 50vw;
+    font-family: "Texturina", serif;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    height: 100%;
+}
+.stanga {
+    height: 100%;
+    width: var(--variable-width);
+    background-image: url(bg_img.jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+
+.dreapta {
+    height: 100%;
+    width: calc(100% - var(--variable-width));
+    background-color: var(--bg);
+    padding: 30px 0px 30px 0px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.logo {
+    margin-top: 10vw;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255,255,255,.4);
+}
+
+.logo > h1{
+    display: inline-block;
+}
+
+.logo > img{
+    width: 30%;
+}
+
+.inputs {
+    background-color: rgba(255,255,255,.6);
+    padding: 30px;
+}
+
+.section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+input {
+    width: 20rem;
+    height: 2rem;
+    border-radius: 3px;
+    border-color: brown;
+}
+
+.button {
+    margin: 30px;
+    width: 12rem;
+    height: 3rem;
+    border-radius: 6px;
+    font-size: 24px;
+}
+
